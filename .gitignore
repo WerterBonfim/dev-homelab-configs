@@ -1,0 +1,26 @@
+# Editor e IDE
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+
+# Segredos e variáveis locais
+.env
+.env.*
+*.pem
+*.key
+id_rsa
+id_ed25519
+secrets/
+credentials/
+
+# Backups e temporários
+*.bak
+*.tmp
+*.log
+.cache/
+
+# Arquivos gerados localmente (não versionar saídas de scripts)
+*.local
+*.override
